@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# Temp folders
+tmp/
+tmp_check/
+tmp_review/
+
+# Preview cache
+preview/cv.pdf.png
+preview/cv_china.pdf.png
+preview_china/
+preview_china_fresh/
+preview_china_latest/
